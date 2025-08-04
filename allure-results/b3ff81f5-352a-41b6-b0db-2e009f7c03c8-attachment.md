@@ -1,0 +1,47 @@
+# Page snapshot
+
+```yaml
+- img "EcoMatcher-New-EmailHeader"
+- heading "Login" [level=2]
+- text: Email address
+- textbox "Email address"
+- text: Password
+- textbox "Password"
+- text: 
+- checkbox "Remember Me"
+- text: Remember Me
+- button "Log In"
+- list:
+  - listitem:
+    - text: Don't have an account?
+    - link "Register":
+      - /url: https://www.ecomatcher.com/sign-up/
+  - listitem:
+    - text: Forgot password?
+    - link "Reset":
+      - /url: https://www.ecomatcher.com/lostpassword/
+- text: Login with social media
+- list:
+  - listitem:
+    - button "Facebook":
+      - img
+      - text: Facebook
+  - listitem:
+    - button "Google":
+      - img
+      - text: Google
+- paragraph:
+  - text: ©2025 All Rights Reserved. EcoMatcher
+  - strong:
+    - link "Privacy statement":
+      - /url: https://ecomatcher.com/terms-conditions/
+  - text: and
+  - strong:
+    - link "Terms":
+      - /url: https://ecomatcher.com/terms-conditions/
+  - text: apply
+- text: This website uses cookies to improve your experience. We'll assume you're ok with this, but you can opt-out if you wish.
+- button "Got It"
+- link "Read More":
+  - /url: https://www.ecomatcher.com/security-privacy/
+```

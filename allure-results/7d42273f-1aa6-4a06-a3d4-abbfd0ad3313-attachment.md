@@ -1,0 +1,42 @@
+# Page snapshot
+
+```yaml
+- navigation:
+  - link "PRODUCT STORE":
+    - /url: index.html
+    - img
+    - text: PRODUCT STORE
+  - list:
+    - listitem:
+      - link "Home (current)":
+        - /url: index.html
+    - listitem:
+      - link "Contact":
+        - /url: "#"
+    - listitem:
+      - link "About us":
+        - /url: "#"
+    - listitem:
+      - link "Cart":
+        - /url: "#"
+    - listitem:
+      - link "Log in":
+        - /url: "#"
+    - listitem
+    - listitem
+    - listitem:
+      - link "Sign up":
+        - /url: "#"
+- heading "Products" [level=2]
+- table:
+  - rowgroup:
+    - row "Pic Title Price x":
+      - cell "Pic"
+      - cell "Title"
+      - cell "Price"
+      - cell "x"
+  - rowgroup
+- heading "Total" [level=2]
+- heading [level=3]
+- button "Place Order"
+```

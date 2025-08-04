@@ -1,0 +1,184 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - paragraph:
+    - text: " Just Launched: EcoMatcher Middle East - See how we’re growing impact in the region."
+    - link "[Read more]":
+      - /url: /ecomatcher-launches-ecomatcher-middle-east/
+  - text: ×
+  - link "Logo Logo Logo Logo Logo":
+    - /url: https://www.ecomatcher.com/
+    - img "Logo"
+    - img "Logo"
+    - img "Logo"
+    - img "Logo"
+    - img "Logo"
+  - list:
+    - listitem:
+      - link "Plant trees":
+        - /url: https://www.ecomatcher.com/select-item/
+    - listitem:
+      - link:
+        - /url: /my-account/my-trees
+    - listitem:
+      - link:
+        - /url: https://www.ecomatcher.com/my-account/
+  - link "0":
+    - /url: https://www.ecomatcher.com/cart/
+  - navigation:
+    - list:
+      - listitem:
+        - link "Tree tools":
+          - /url: https://www.ecomatcher.com/tree-manager/
+      - listitem:
+        - link "Locations":
+          - /url: https://www.ecomatcher.com/tree-planting-organisations/
+      - listitem:
+        - link "Tech":
+          - /url: https://www.ecomatcher.com/technologies/
+      - listitem:
+        - link "TREES+":
+          - /url: https://www.ecomatcher.com/carboncredits/
+      - listitem:
+        - link "Academy":
+          - /url: https://www.ecomatcher.com/academy/
+      - listitem:
+        - link "Blogs":
+          - /url: https://www.ecomatcher.com/blog/
+      - listitem:
+        - link "About":
+          - /url: https://www.ecomatcher.com/about-us/
+- heading "Welcome!Let’s plant and make the planet smile!" [level=3]
+- paragraph: "Here’s what you can do next:"
+- img "birds-left"
+- img "birds-right"
+- img "setting profile"
+- paragraph:
+  - strong: Customize your profile
+- paragraph: Upload your company logo or a picture, enter your name and website, and more.
+- img "TreeBoard"
+- paragraph:
+  - strong: View all trees with TreeBoard
+- paragraph: TreeBoard offers an overview of all your trees, an Impact Report, and more.
+- img "TreeManager"
+- paragraph:
+  - strong: Gift trees with TreeManager
+- paragraph: TreeManager offers you various online easy-to-use digital gifting tools.
+- img "Academy"
+- paragraph:
+  - strong: Learn more with the Academy
+- paragraph: The Academy offers short video tutorials on all features of EcoMatcher.
+- img "footer-img 2"
+- link "":
+  - /url: https://www.linkedin.com/company/ecomatcher
+- link "":
+  - /url: https://www.facebook.com/EcoMatcher
+- link "":
+  - /url: https://twitter.com/EcoMatcher
+- link:
+  - /url: https://www.youtube.com/@ecomatcher
+- link "":
+  - /url: https://www.instagram.com/ecomatcher
+- link "":
+  - /url: /contact-us/
+- contentinfo:
+  - heading "About EcoMatcher" [level=5]
+  - paragraph: EcoMatcher helps companies to become visibly more sustainable through transparent tree planting.
+  - paragraph
+  - paragraph:
+    - link "":
+      - /url: https://www.linkedin.com/company/ecomatcher-ltd/
+    - link "":
+      - /url: https://www.instagram.com/ecomatcher
+    - link "":
+      - /url: https://twitter.com/ecomatcher
+    - link "":
+      - /url: https://www.facebook.com/ecomatcher
+  - paragraph
+  - link:
+    - /url: https://www.bcorporation.net/en-us/find-a-b-corp/company/ecomatcher-limited/
+  - link:
+    - /url: https://www.ecomatcher.com/ecomatcher-earns-microsoft-365-certification/
+  - heading "Tree tools" [level=5]
+  - list:
+    - listitem:
+      - link "TreeTracker 3D":
+        - /url: https://www.ecomatcher.com/track/
+    - listitem:
+      - link "ForestTracker demo":
+        - /url: https://www.ecomatcher.com/forest-map/?fid=909
+    - listitem:
+      - link "TreeManager":
+        - /url: https://www.ecomatcher.com/tree-manager/
+    - listitem:
+      - link "TreeChain":
+        - /url: https://www.ecomatcher.com/treechain/
+    - listitem:
+      - link "App (iOS/Android)":
+        - /url: https://www.ecomatcher.com/treeapp/
+    - listitem:
+      - link "App for Microsoft Teams":
+        - /url: https://teams.ecomatcher.com
+    - listitem:
+      - link "Integration tools (API)":
+        - /url: https://www.ecomatcher.com/intro-api-integration/
+  - heading "Learn more" [level=5]
+  - list:
+    - listitem:
+      - link "TREES+":
+        - /url: https://www.ecomatcher.com/carboncredits/
+    - listitem:
+      - link "Technologies":
+        - /url: https://www.ecomatcher.com/technologies/
+    - listitem:
+      - link "Academy (videos)":
+        - /url: https://www.ecomatcher.com/academy/
+    - listitem:
+      - link "FAQ":
+        - /url: https://www.ecomatcher.com/faq/
+    - listitem:
+      - link "Business ideas":
+        - /url: https://www.ecomatcher.com/#business_idea
+  - heading "Company" [level=5]
+  - list:
+    - listitem:
+      - link "About us":
+        - /url: https://www.ecomatcher.com/about-us/
+    - listitem:
+      - link "EcoMatcher Global Forest":
+        - /url: https://www.ecomatcher.com/ecomatcher-global-forest/
+    - listitem:
+      - link "Code of conduct":
+        - /url: https://www.ecomatcher.com/code-of-conduct/
+    - listitem:
+      - link "Terms and conditions":
+        - /url: https://www.ecomatcher.com/terms-conditions/
+    - listitem:
+      - link "Privacy policy":
+        - /url: https://www.ecomatcher.com/security-privacy/
+  - heading "Partnership" [level=5]
+  - list:
+    - listitem:
+      - link "Tree Planting Partner":
+        - /url: https://www.ecomatcher.com/questionnaire/
+    - listitem:
+      - link "Partner Program":
+        - /url: https://www.ecomatcher.com/channel-partner-intro/
+  - heading "Contact" [level=5]
+  - list:
+    - listitem:
+      - link "Contact us":
+        - /url: https://www.ecomatcher.com/contact-us/
+  - heading "Payments accepted" [level=5]
+  - img "Payments accepted"
+  - heading "Subscribe our newsletter" [level=5]
+  - paragraph: Subscribe to the EcoMatcher newsletter and receive updates about our projects, results and the latest tree news without register/login to the platform.
+  - link "Subscribe":
+    - /url: /newsletter
+  - paragraph: © 2025 EcoMatcher Ltd.
+- text: This website uses cookies to improve your experience. We'll assume you're ok with this, but you can opt-out if you wish.
+- button "Got It"
+- link "Read More":
+  - /url: https://www.ecomatcher.com/security-privacy/
+```
